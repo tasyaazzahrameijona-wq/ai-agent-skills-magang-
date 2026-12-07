@@ -1,17 +1,17 @@
-# AI Agent Skills: Otomasi Tugas Repetitif Magang
+# Sistem Otomasi Administrasi Magang Berbasis AI Agent Skills
 
-Repositori ini berisi 5 **AI Agent Skills** berbasis standar terbuka (`SKILL.md`) untuk mengotomatisasi pekerjaan operasional dan administratif berulang pada 5 instansi/perusahaan tempat magang.
+Repositori ini memuat 5 rancangan **AI Agent Skills** (`SKILL.md`) yang disusun untuk menangani aktivitas operasional berulang (repetitif) pada 5 instansi/perusahaan studi kasus magang.
 
-## Daftar Studi Kasus, Ritme Kerja & AI Agent Skills
+## Pemetaan Studi Kasus, Ritme Kerja & Skill
 
-| No | Studi Kasus Magang | Nama Skill | Ritme / Alur Kerja Otomasi |
+| No | Lokasi Studi Kasus Magang | Nama Skill | Ritme Eksekusi Agent (Input -> Proses -> Output) |
 | :--- | :--- | :--- | :--- |
-| **1** | Customer Service Telekomunikasi (Telkomsel) | `telco-cs-troubleshooter` | Identifikasi keluhan jaringan/kuota -> Diagnosa langkah mandiri -> Eskalasi tiket gangguan teknis. |
-| **2** | Pengawasan Konten Digital (Kominfo) | `kominfo-hoax-moderator` | Klasifikasi aduan konten negatif/hoaks -> Verifikasi indikator pelanggaran -> Draf rekomendasi tindak lanjut. |
-| **3** | Kurator & Layanan Pengunjung Museum | `museum-curator-guide` | Katalogisasi deskripsi artefak sejarah -> Penyusunan narasi pemandu tur -> Penjadwalan kunjungan rombongan. |
-| **4** | Admin Operasional & Gudang Logistik | `logistik-resi-tracker` | Rekapitulasi status pengiriman/resi -> Deteksi keterlambatan transit -> Draf notifikasi komplain ke kurir/pelanggan. |
-| **5** | Administrasi Akademik Kampus / Sekolah | `kampus-akademik-admin` | Verifikasi syarat pengajuan surat aktif/cuti kuliah -> Rekap jadwal ujian -> Pembuatan draf surat keterangan. |
+| **1** | Administrasi Perkantoran (Dinas Pemda) | `pemda-tata-naskah` | Input dokumen/instruksi -> Klasifikasi jenis naskah & kode -> Draf surat dinas / lembar kendali. |
+| **2** | Klinik Dokter (Registrasi & Anamnesa) | `klinik-intake-pasien` | Input keluhan & data pasien -> Skrining gejala darurat -> Catatan anamnesa terstruktur dokter. |
+| **3** | Digital Marketing Agency | `agency-campaign-ops` | Input brief produk / data iklan -> Penyusunan kalender konten atau evaluasi ROI -> Laporan klien. |
+| **4** | Perusahaan Sawit (Bagian HRD) | `sawit-sdm-operasional` | Input CV pelamar / data masa kerja -> Evaluasi kelayakan site & K3 -> Rekap rekomendasi HR. |
+| **5** | Bank (Bagian Kredit) | `bank-verifikasi-kredit` | Input berkas & penghasilan nasabah -> Audit syarat & hitung rasio cicilan -> Ringkasan 5C. |
 
-## Cara Penggunaan
-1. Salin folder `skills/` ke dalam direktori proyek AI Agent yang mendukung format `SKILL.md` (seperti OpenCode, Claude Code, Cursor, atau GitHub Copilot).
-2. Panggil *skill* yang diinginkan menggunakan perintah `/nama-skill` atau sebutkan di dalam *prompt* sesuai studi kasus yang ditangani.
+## Panduan Aktivasi
+1. Unduh repositori ini dan tempatkan folder `skills/` ke dalam direktori kerja AI Agent (OpenCode, Cursor, Claude Code, atau GitHub Copilot).
+2. Panggil skill yang diperlukan sesuai studi kasus melalui perintah `/nama-skill` diikuti data kasus yang ingin diproses.
